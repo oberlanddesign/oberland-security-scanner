@@ -22,7 +22,7 @@
     "cheerio": "1.2.0"
   },
   "devDependencies": {
-    "typescript": "~5.9.3",
+    "typescript": "~7.0.2",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
