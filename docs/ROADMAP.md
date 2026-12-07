@@ -2,9 +2,9 @@
 
 ## Initial release
 
-- Validate the Docker image and Compose runtime on a Docker-enabled machine.
-- Complete maintainer review and agree on public GitHub publication.
-- Enable private vulnerability reporting and run CI on the published commit.
+- Validate Compose runtime and container restrictions on a Docker-enabled machine. The image build has passed CI.
+- Complete review for a tagged release and apply relevant dependency security updates.
+- Keep private vulnerability reporting and CI operational. Public source publication was approved and completed on 8 December 2026.
 - Collect real feedback and document reproducible issues without inventing adoption.
 
 ## Candidate improvements

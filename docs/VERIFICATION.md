@@ -12,6 +12,14 @@ Preparation date: 7 December 2026. These results describe local checks, not a pu
 
 ## Not verified
 
-Docker image build, Compose runtime and resource restrictions (Docker is absent on the preparation machine); GitHub Actions (repository not uploaded); public deployment; physical mobile devices; long-term operation; external adoption; complete DNS/CSP/SEO validity; penetration-test coverage.
+At local preparation time: Docker image build, Compose runtime and resource restrictions (Docker is absent on the preparation machine); GitHub Actions (repository not yet uploaded). The public source verification below supersedes the image-build and Actions limits; remaining limits include public deployment; physical mobile devices; long-term operation; external adoption; complete DNS/CSP/SEO validity; penetration-test coverage.
 
 The preview used a disposable local-only access key, and its server was stopped after verification. Real scan reports and screenshots with domain-specific findings are outside the source repository and are not part of publication.
+
+## Public source verification — 8 December 2026
+
+- Published with explicit maintainer approval at https://github.com/oberlanddesign/oberland-security-scanner.
+- Initial source commit `765344760cacb73194c225f9b9307f3e9592e228` passed [GitHub Actions](https://github.com/oberlanddesign/oberland-security-scanner/actions/runs/47940155033), including the Docker image build. Container runtime and Compose restrictions remain unverified.
+- Public visibility and anonymous access to README, MIT license, contribution and security guidance verified. Private vulnerability reporting enabled and confirmed through GitHub.
+- Dependency audit repeated immediately before publication: zero known production advisories. The previously announced Next.js update still requires follow-up.
+- No hosted scanner deployment, tagged release or application submission occurred. No adoption metrics are asserted.

@@ -20,7 +20,7 @@ Working assumption: website operators and developers reviewing domains they own 
 
 ## Operating Context
 
-Self-hosted single-process application. Shared operator access key required. Public hosting and repository publication need the user's agreement.
+Self-hosted single-process application. Shared operator access key required. Public source publication was approved on 8 December 2026 at https://github.com/oberlanddesign/oberland-security-scanner. Public hosting requires a separate deployment decision.
 
 ## Evidence
 

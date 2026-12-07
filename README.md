@@ -19,6 +19,8 @@ No crawling, JavaScript execution, port scans, exploit requests, password attemp
 Requires Node.js 24 and npm. From this directory:
 
 ```sh
+git clone https://github.com/oberlanddesign/oberland-security-scanner.git
+cd oberland-security-scanner
 npm ci --ignore-scripts
 cp .env.example .env.local
 openssl rand -hex 32
@@ -47,7 +49,7 @@ Requires Docker Engine/Desktop with Compose. Create a `.env` file containing a g
 docker compose up --build -d
 ```
 
-The supplied configuration binds port 3000 to **127.0.0.1 only**, runs as a non-root user, uses a read-only filesystem, drops Linux capabilities and bounds memory, CPU and processes. Do not commit `.env` files. Docker build and runtime must be validated on a Docker-enabled machine before release; see [release checklist](docs/RELEASE_CHECKLIST.md).
+The supplied configuration binds port 3000 to **127.0.0.1 only**, runs as a non-root user, uses a read-only filesystem, drops Linux capabilities and bounds memory, CPU and processes. Do not commit `.env` files. The image build passed in GitHub Actions. Compose runtime and resource restrictions still require validation on a Docker-enabled machine before a production release; see [release checklist](docs/RELEASE_CHECKLIST.md).
 
 ## API
 
@@ -89,13 +91,13 @@ npm run typecheck
 npm audit --omit=dev
 ```
 
-Tests cover unsafe targets and address families, mixed/failed DNS resolution, socket pinning, redirect validation and limits, payload limits, API access controls, rate limits and conservative interpretation. Deterministic tests use mocks and do not scan third-party websites. GitHub Actions also defines a Docker image build; it has not run until the repository is published and Actions completes.
+Tests cover unsafe targets and address families, mixed/failed DNS resolution, socket pinning, redirect validation and limits, payload limits, API access controls, rate limits and conservative interpretation. Deterministic tests use mocks and do not scan third-party websites. The [initial published commit passed GitHub Actions](https://github.com/oberlanddesign/oberland-security-scanner/actions/runs/47940155033), including the tests, build, type check, dependency audit and Docker image build. See [local verification](docs/VERIFICATION.md) for scope and remaining limits.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [the roadmap](docs/ROADMAP.md).
 
 ## Project status
 
-Initial local implementation. No public usage, adoption, contributor counts or community impact are claimed. This project was created independently without importing private OberlandOS application code. AI assistance was used for initial implementation and documentation. Maintainers remain responsible for review and releases.
+Early public source version. No tagged release or hosted service is provided. No public usage, adoption, contributor counts or community impact are claimed. This project was created independently without importing private OberlandOS application code. AI assistance was used for initial implementation and documentation. Maintainers remain responsible for review and releases.
 
 The `package.json` flag `private: true` prevents accidental npm publication; it does not restrict the MIT license or public GitHub source distribution.
 
