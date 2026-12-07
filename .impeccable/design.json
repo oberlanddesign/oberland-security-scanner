@@ -1,0 +1,15 @@
+{
+  "mode": "operate",
+  "tokens": {
+    "background": "#f4f6f7",
+    "surface": "#ffffff",
+    "ink": "#172c35",
+    "muted": "#4e626b",
+    "line": "#cdd7dc",
+    "accent": "#155e52",
+    "focus": "#007f98",
+    "container": 1180,
+    "breakpoints": [520, 850],
+    "spacing": [16, 24, 32, 40]
+  }
+}

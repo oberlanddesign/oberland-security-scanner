@@ -1,0 +1,19 @@
+services:
+  scanner:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      SCANNER_API_KEY: ${SCANNER_API_KEY:?Set SCANNER_API_KEY in .env}
+      SCANNER_ORIGIN: ${SCANNER_ORIGIN:-}
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 512m
+    cpus: 1.0
+    restart: unless-stopped
